@@ -1,0 +1,54 @@
+body{
+    background-image: url("./assets/abstract-dark-blurred-background-smooth-gradient-texture-color-shiny-bright-website-pattern-banner-header-sidebar-graphic-art-image.jpg ");
+}
+.card {
+    width: 300px;
+    background-color: rgba(255, 255, 255, 0.2) !important;
+    border: none;
+}
+
+.guess1{
+    border: 1px solid black; padding: 5px;
+    width: fit-content;
+    margin-top: 5px;
+    border: none;
+}
+.guess2{
+    border: 1px solid black; padding: 5px;
+    width: fit-content;
+    margin-top: 5px;
+    border: none;
+}
+
+.guess{
+    display: flex;
+    justify-content: middle;
+
+}
+.blink {
+  animation: blink 0.3s ease-in-out 2;
+  color: red;
+}
+
+@keyframes blink {
+  0% { opacity: 1; }
+  50% { opacity: 0; }
+  100% { opacity: 1; }
+}
+
+.custom-popup {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.popup-box {
+  background: white;
+  padding: 20px 30px;
+  border-radius: 8px;
+  text-align: center;
+}
